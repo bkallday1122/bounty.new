@@ -147,7 +147,7 @@ the handler parses the multipart form data and calls your `onFeedback` callback 
 />
 ```
 
-## context api
+## Context API
 
 ```ts
 const {
@@ -163,18 +163,18 @@ const {
 } = useFeedback();
 ```
 
-## server handler
+## Server handler
 
-`createFeedbackHandler` returns a `POST` handler compatible with next.js app router route handlers.
+`createFeedbackHandler` returns a `POST` handler compatible with Next.js App Router route handlers.
 
 ```ts
 createFeedbackHandler({
-  adapters: {},                      // chat sdk adapters (can be empty)
-  channels: [],                      // chat sdk channel ids (can be empty)
+  adapters: {},                      // chat SDK adapters (can be empty)
+  channels: [],                      // chat SDK channel ids (can be empty)
   onFeedback: async (data) => {},    // your callback — this is where you send the data
   formatTitle: (data) => string,     // override card title
   formatBody: (data) => string,      // override card body
-  botName: string,                   // chat sdk bot name
+  botName: string,                   // chat SDK bot name
 })
 ```
 
@@ -249,4 +249,4 @@ this package collects user-provided feedback along with contextual data. be awar
 - `react-grab` — element context resolution
 - `bippy` — react fiber traversal for component names
 - `html2canvas-pro` — screenshot capture
-- `chat`, `@chat-adapter/state-memory` — chat sdk (used by server handler)
+- `chat`, `@chat-adapter/state-memory` — chat SDK (used by server handler)
